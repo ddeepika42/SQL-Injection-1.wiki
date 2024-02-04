@@ -84,8 +84,12 @@ Hence, administrator is the user login
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/629e1ebe-6a4c-4e7d-ab30-1ac5793d463d)
 
 
-## 5. Lab
+## 5. Lab: SQL Injection attack, listing the database contents on Oracle
+This lab contains a SQL injection vulnerability in the product category filter. The results from the query are returned in the application's response so you can use a UNION attack to retrieve data from other tables.
 
+The application has a login function, and the database contains a table that holds usernames and passwords. You need to determine the name of this table and the columns it contains, then retrieve the contents of the table to obtain the username and password of all users.
+
+To solve the lab, log in as the administrator user. 
 
 We first analyze which column the query is being returned and contains the users text data by using a payload in filter category:
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/34f75194-3efe-4ea2-a712-7d044907a2e4)
@@ -108,12 +112,7 @@ Replacing the details of the column names we get the administrator details:
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2ad15e76-43bc-4813-b579-c27e4b7dea25)
 
 
-## 6. Lab: SQL Injection attack, listing the database contents on Oracle
-This lab contains a SQL injection vulnerability in the product category filter. The results from the query are returned in the application's response so you can use a UNION attack to retrieve data from other tables.
-
-The application has a login function, and the database contains a table that holds usernames and passwords. You need to determine the name of this table and the columns it contains, then retrieve the contents of the table to obtain the username and password of all users.
-
-To solve the lab, log in as the administrator user. 
+## 6. Lab: SQL Injection 
 
 
 

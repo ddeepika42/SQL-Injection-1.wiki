@@ -34,6 +34,51 @@ To solve the lab, perform a SQL injection attack that logs in to the application
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/f26e1156-be4b-467b-b958-29eb10d21f8f)
 
+## 3. Lab: SQL injection attack, querying the database type and version on Oracle
+ This lab contains a SQL injection vulnerability in the product category filter. You can use a UNION attack to retrieve the results from an injected query.
+
+To solve the lab, display the database version string. 
+
+-Burp Suite acts as an intercepting proxy, allowing users to intercept and modify HTTP requests and responses between the browser and the web server.
+
+-The query is returning two columns, both of which contain text, using a payload like the following in the category parameter = Accessories.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/507686ca-3dd7-4825-b74a-af4486fcd030)
+
+-Display the payload database version
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/16f4ed60-9326-4e60-97f5-ac6414e71d44)
+
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/14e6d33c-fa39-4b33-80dd-be60bc86facb)
+
+
+## 4. Lab: SQL Injection attack, listing the database contents on non-Oracle databases
+ This lab contains a SQL injection vulnerability in the product category filter. The results from the query are returned in the application's response so you can use a UNION attack to retrieve data from other tables.
+
+The application has a login function, and the database contains a table that holds usernames and passwords. You need to determine the name of this table and the columns it contains, then retrieve the contents of the table to obtain the username and password of all users.
+
+To solve the lab, log in as the administrator user. 
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/043511f4-ad7b-4468-9351-39a4c5b9d038)
+
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a01fcf31-16b1-4eab-83b7-b377a3eb6430)
+
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/318b5e18-5b11-4381-ac62-895b392ffdee)
+
+users_kytrpd
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/f84589ea-d6c8-449e-8d85-bbf7ad0a8f18)
+
+username_rlzidj , password_pkilyn
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/36174f75-8e53-4dd5-8e1b-783838a68780)
+
+username: administrator password:jlt59oxqndt503cmff1g
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/629e1ebe-6a4c-4e7d-ab30-1ac5793d463d)
+
 
 
 

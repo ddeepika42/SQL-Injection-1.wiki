@@ -112,7 +112,36 @@ Replacing the details of the column names we get the administrator details:
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2ad15e76-43bc-4813-b579-c27e4b7dea25)
 
 
-## 6. Lab: SQL Injection 
+## 6. Lab: SQL Injection attack, determining the number of columns returned by the query.
+ This lab contains a SQL injection vulnerability in the product category filter. The results from the query are returned in the application's response, so you can use a UNION attack to retrieve data from other tables. The first step of such an attack is to determine the number of columns that are being returned by the query. You will then use this technique in subsequent labs to construct the full attack.
+
+To solve the lab, determine the number of columns returned by the query by performing a SQL injection UNION attack that returns an additional row containing null values
+
+We modify the request that sets the product category filter: 
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2429e0b9-276c-4a64-a1e4-49ad933af860)
+
+We modify the category parameter to add an additional column containing a null value: 
+* NULL,NULL,NULL: In the context of SQL injection, these are placeholder values that are used to fill in the columns of the injected SELECT statement.
+* NULL values should match the number of columns in the original SELECT statement.
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/357949e1-6dda-4382-9aa0-92178a74eb4e)
+
+'+UNION+SELECT+NULL,NULL,NULL--
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/905bc504-15d1-441b-a0b4-6aba67048c5d)
+
+
+## 7. Lab: SQL Injection attack, finding a column containing text
+This lab contains a SQL injection vulnerability in the product category filter. The results from the query are returned in the application's response, so you can use a UNION attack to retrieve data from other tables. To construct such an attack, you first need to determine the number of columns returned by the query. You can do this using a technique you learned in a [previous lab]. The next step is to identify a column that is compatible with string data.
+
+The lab will provide a random value that you need to make appear within the query results. To solve the lab, perform a SQL injection UNION attack that returns an additional row containing the value provided. This technique helps you determine which columns are compatible with string data.
+
+Make the database retrieve the string: '3Qnqp7'
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4a36a237-05dd-48e3-8aad-ea0402fd6f02)
+
+'+UNION+SELECT+NULL,'3Qnqp7',NULL--
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c2272e6a-4f28-4a06-8db0-8df684c6983c)
+
+
 
 
 

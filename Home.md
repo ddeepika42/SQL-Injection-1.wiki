@@ -59,24 +59,28 @@ The application has a login function, and the database contains a table that hol
 
 To solve the lab, log in as the administrator user. 
 
+We first analyze which column the query is being returned and contains the users text data:
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/043511f4-ad7b-4468-9351-39a4c5b9d038)
 
-
+Then, retrieve the list of tables in the database: 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a01fcf31-16b1-4eab-83b7-b377a3eb6430)
 
-
+Obtain the name of the table containing user credentials:
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/318b5e18-5b11-4381-ac62-895b392ffdee)
 
-users_kytrpd
+**users_kytrpd**
 
+We then found the user details from the above:
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/f84589ea-d6c8-449e-8d85-bbf7ad0a8f18)
 
-username_rlzidj , password_pkilyn
+**username_rlzidj** , **password_pkilyn**
 
+We find the password for the administrator user and then use it to log in in the webpage.
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/36174f75-8e53-4dd5-8e1b-783838a68780)
 
-username: administrator password:jlt59oxqndt503cmff1g
+**username: administrator** , **password:jlt59oxqndt503cmff1g**
 
+Hence, administrator is the user login
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/629e1ebe-6a4c-4e7d-ab30-1ac5793d463d)
 
 

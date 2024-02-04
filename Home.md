@@ -163,6 +163,29 @@ The goal is to extract the values from the username and password columns of the 
 **administrator | mf4cocm14puz2aibwlhv**
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/5be0df18-7885-4e1f-9a1e-d20af8c39c6b)
 
+## 9. Lab: SQL Injection attack, retrieving multiple values in a single column
+ This lab contains a SQL injection vulnerability in the product category filter. The results from the query are returned in the application's response so you can use a UNION attack to retrieve data from other tables.
+
+The database contains a different table called users, with columns called username and password.
+
+To solve the lab, perform a SQL injection UNION attack that retrieves all usernames and passwords, and use the information to log in as the administrator user. 
+
+* NULL,'abc': In this case, the injected SELECT statement has two columns. 
+* The first column is filled with the NULL value, and the second column is populated with the value 'abc'.
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/317524c2-7b68-4b09-a8af-852f9ecd3ae8)
+
+In order to retrieve the contents of the users table: 
+* NULL,username||'*'||password: In this case, the injected SELECT statement has two columns. 
+* The first column is filled with the NULL value, and the second column is a concatenation of the username, '*', and password columns.
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/f8e2135a-cb61-447e-bfd6-005cd03924c2)
+
+The application's response contains usernames and passwords. 
+**administrator*n4purv7w2pi7d6gq5qz0**
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6d5e1470-5bb3-41bc-a343-b9959142d613)
+
+
+
+
 
 
 

@@ -139,6 +139,8 @@ Make the database retrieve the string: '3Qnqp7'
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4a36a237-05dd-48e3-8aad-ea0402fd6f02)
 
 '+UNION+SELECT+NULL,'3Qnqp7',NULL--
+* NULL,'3Qnqp7',NULL: In this case, the injected SELECT statement has three columns.
+* The second column is populated with the value '3Qnqp7'.
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c2272e6a-4f28-4a06-8db0-8df684c6983c)
 
 

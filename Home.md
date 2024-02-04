@@ -84,5 +84,38 @@ Hence, administrator is the user login
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/629e1ebe-6a4c-4e7d-ab30-1ac5793d463d)
 
 
+## 5. Lab
+
+
+We first analyze which column the query is being returned and contains the users text data by using a payload in filter category:
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/34f75194-3efe-4ea2-a712-7d044907a2e4)
+
+Then, retrieve the list of tables in the database and table containing the user details:
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/06e6168c-286c-4d68-9ca9-0a07333e61ee)
+
+**USERS_DDLWBA**
+
+Replacing the user detail and obtaining the column details in the table:
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/e18c4981-6d5c-433e-ba4a-b9d336706262)
+
+**USERNAME_DVMMQL** , **PASSWORD_APCZND**
+
+Replacing the details of the column names we get the administrator details:
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c012b0dd-71a0-499e-b1cc-5b4d0ec90d82)
+
+**username: administrator** , **password hwlbjursgonsdjk2dije**
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2ad15e76-43bc-4813-b579-c27e4b7dea25)
+
+
+## 6. Lab: SQL Injection attack, listing the database contents on Oracle
+This lab contains a SQL injection vulnerability in the product category filter. The results from the query are returned in the application's response so you can use a UNION attack to retrieve data from other tables.
+
+The application has a login function, and the database contains a table that holds usernames and passwords. You need to determine the name of this table and the columns it contains, then retrieve the contents of the table to obtain the username and password of all users.
+
+To solve the lab, log in as the administrator user. 
+
+
+
 
 

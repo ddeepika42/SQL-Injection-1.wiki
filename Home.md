@@ -207,6 +207,9 @@ To solve the lab, log in as the administrator user.
 -Enumerate the password of the adminstrator user
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/77456a7f-3e9e-4b2c-adf9-cccfaca93a9a)
 
+-Check until the length is short then When the condition stops being true the "Welcome back" message disappears, the length of the password is determined, which is in fact 20 characters long. 
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/17f785fc-8d4d-4bc8-8cce-e4b7b18e92dc)
+
 
 
 ## 11. Lab 

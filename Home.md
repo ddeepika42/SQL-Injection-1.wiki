@@ -199,8 +199,6 @@ To solve the lab, log in as the administrator user.
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/63adf438-b419-41fc-a09a-795cbc59c6e6)
 
 
-
-
 ## 11. Lab 
 -We use Burp Suite to intercept and modify the request containing the TrackingId cookie
 -This indicates that the target is probably using an Oracle database.

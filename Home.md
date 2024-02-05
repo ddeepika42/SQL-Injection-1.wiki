@@ -198,6 +198,16 @@ To solve the lab, log in as the administrator user.
 -We can see "Welcome back" message does not appear in the response.
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/63adf438-b419-41fc-a09a-795cbc59c6e6)
 
+-We then try to  identify the user in the table, if the welcome back message exists then the user exits.
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/b7e4197d-0e3c-43d5-924c-cff72e9fc243)
+
+-Confirm that username administrator exists users table
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/92a0147c-79b3-4f94-b920-27d132635f0d)
+
+-Enumerate the password of the adminstrator user
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/77456a7f-3e9e-4b2c-adf9-cccfaca93a9a)
+
+
 
 ## 11. Lab 
 -We use Burp Suite to intercept and modify the request containing the TrackingId cookie

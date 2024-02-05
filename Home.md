@@ -184,6 +184,20 @@ The application's response contains usernames and passwords.
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6d5e1470-5bb3-41bc-a343-b9959142d613)
 
 
+## 10. Lab: Blind SQL Injection conditional response
+ This lab contains a blind SQL injection vulnerability. The application uses a tracking cookie for analytics, and performs a SQL query containing the value of the submitted cookie.
+
+The results of the SQL query are not returned, and the application does not respond any differently based on whether the query returns any rows. If the SQL query causes an error, then the application returns a custom error message.
+
+The database contains a different table called users, with columns called username and password. You need to exploit the blind SQL injection vulnerability to find out the password of the administrator user.
+
+To solve the lab, log in as the administrator user. 
+
+-We use Burp Suite to intercept and modify the request containing the TrackingId cookie
+-This indicates that the target is probably using an Oracle database.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/05ee1175-ad7c-4a17-bb12-6e090dfe4b11)
+
 
 
 

@@ -37,5 +37,11 @@ The application strips path traversal sequences from the user-supplied filename 
 
 To solve the lab, retrieve the contents of the /etc/passwd file.
 
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/63900d2a-3150-4aac-bd95-fc3e88f4700f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/01c677f0-3d9a-4b81-becf-34aadafd5a8f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6532b7e8-c862-4f16-9f35-ad8ca3d927a7)
+
 
 

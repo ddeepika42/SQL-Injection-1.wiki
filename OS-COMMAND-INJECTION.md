@@ -10,3 +10,15 @@ To solve the lab, exploit the blind OS command injection vulnerability to cause 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/7ad7f774-f7c0-45c4-9bdb-d651aebee9b6)
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a8a03138-a9ad-4576-b313-402659ffbf4c)
+
+## Lab: Blind [OS command injection](https://portswigger.net/web-security/os-command-injection) with output redirection
+## This lab contains a blind OS command injection vulnerability in the feedback function.
+
+The application executes a shell command containing the user-supplied details. The output from the command is not returned in the response. However, you can use output redirection to capture the output from the command. There is a writable folder at:
+
+/var/www/images/
+The application serves the images for the product catalog from this location. You can redirect the output from the injected command to a file in this folder, and then use the image loading URL to retrieve the contents of the file.
+
+To solve the lab, execute the whoami command and retrieve the output.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/142dcffb-0b07-41e7-a4a0-6d2177920f48)

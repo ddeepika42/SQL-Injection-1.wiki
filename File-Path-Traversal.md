@@ -16,6 +16,14 @@ The application blocks traversal sequences but treats the supplied filename as b
 
 To solve the lab, retrieve the contents of the /etc/passwd file.
 
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/47c645ca-e084-4dc4-a6f5-ac66f209ad65)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/622f97bf-a03c-40dc-8591-af49a22eb2ed)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/cb48198a-993b-44f2-8d02-a5b90a3881b0)
+
+
+
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/8307d664-f681-4c82-9448-1ca9a991fc3b)
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/9f8a3018-0dc1-4f52-ade0-002a4ba50c74)

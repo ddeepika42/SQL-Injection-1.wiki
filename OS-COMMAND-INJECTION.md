@@ -50,6 +50,27 @@ To solve the lab, exploit the blind OS command injection vulnerability to issue 
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/eb21b4f4-087a-405b-9267-9c3a5aef6197)
 
+# Lab: Blind [OS command injection](https://portswigger.net/web-security/os-command-injection) with out-of-band data exfiltration
+## This lab contains a blind OS command injection vulnerability in the feedback function.
+
+The application executes a shell command containing the user-supplied details. The command is executed asynchronously and has no effect on the application's response. It is not possible to redirect output into a location that you can access. However, you can trigger out-of-band interactions with an external domain.
+
+To solve the lab, execute the whoami command and exfiltrate the output via a DNS query to Burp Collaborator. You will need to enter the name of the current user to complete the lab.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/b7d54780-57cd-4bcf-bd22-2db9e4c0f7c6)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/7f88a5ab-cf46-44fa-8418-e60559708c5f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c159e598-196b-41c4-ab17-6c5a575bf60c)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a2817765-d148-49fb-a88c-6bc827b52795)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/705e9547-f0d1-4bb4-8a6d-1c97fa0ef5ef)
+
+
+
+
+
 
 
 

@@ -65,8 +65,43 @@ To solve the lab, deliver an exploit to the victim that calls the print() functi
 ``deliver to victim``
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/70797efd-c71d-41cf-b5a3-09cd8e144a12)
 
+``REFLECTED``
 
-# 
+# Lab: [Reflected XSS](https://portswigger.net/web-security/cross-site-scripting/reflected) into attribute with angle brackets HTML-encoded
+## This lab contains a [reflected cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/reflected) vulnerability in the search blog functionality where angle brackets are HTML-encoded. To solve this lab, perform a cross-site scripting attack that injects an attribute and calls the alert function.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/66a31315-f1c3-4c34-bfc4-3906fce4b22d)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a0284c90-cae7-4759-b888-c98f66ed3180)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/e10d362f-5f78-4856-ad9a-21494dfe2694)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/32ebf4ff-31a7-4247-99f6-adc1b176d045)
+
+# Lab: [Reflected XSS](https://portswigger.net/web-security/cross-site-scripting/reflected) into a JavaScript string with angle brackets HTML encoded
+## This lab contains a [reflected cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/reflected) vulnerability in the search query tracking functionality where angle brackets are encoded. The reflection occurs inside a JavaScript string. To solve this lab, perform a cross-site scripting attack that breaks out of the JavaScript string and calls the alert function.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6abf83f8-57d9-4d6d-b833-5c6472ee9d13)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2fab1e3d-7f3b-4534-8e76-6972ae9c6d3e)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6a078763-303a-47e2-b9e6-720d73c7836b)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6299238b-d050-46d5-a744-dd264467cac3)
+
+# Lab: Reflected [DOM XSS](https://portswigger.net/web-security/cross-site-scripting/dom-based)
+## This lab demonstrates a reflected DOM vulnerability. Reflected DOM vulnerabilities occur when the server-side application processes data from a request and echoes the data in the response. A script on the page then processes the reflected data in an unsafe way, ultimately writing it to a dangerous sink.
+
+To solve this lab, create an injection that calls the alert() function.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/965dd5fd-73e0-40a5-8057-393c6960fdcc)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/7e94a2e7-acef-41d2-88af-78933a76db2d)
+
+
+
+
+
 
 
 

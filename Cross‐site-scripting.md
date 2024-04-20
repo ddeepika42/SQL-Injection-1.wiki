@@ -45,3 +45,28 @@ To solve this lab, perform a cross-site scripting attack that calls the alert fu
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2f8355a5-5ffc-434f-b009-891489485252)
 
+# Lab: [DOM XSS](https://portswigger.net/web-security/cross-site-scripting/dom-based) in jQuery selector sink using a hashchange event
+## This lab contains a [DOM-based cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/dom-based) vulnerability on the home page. It uses jQuery's $() selector function to auto-scroll to a given post, whose title is passed via the location.hash property.
+
+To solve the lab, deliver an exploit to the victim that calls the print() function in their browser.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/5c5e17af-3254-4f5d-a913-df3adca5ffee)
+
+``Open exploit server from lab banner ``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/778699f2-4e3f-4d4b-ad2c-cf830e32620e)
+
+`` store the exploit and view ``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2da12cc9-eb9a-4cf5-b6f9-cfd6c28509c1)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/117583af-69d0-4f1a-ac38-cb31b6070033)
+
+``deliver to victim``
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/70797efd-c71d-41cf-b5a3-09cd8e144a12)
+
+
+
+
+
+

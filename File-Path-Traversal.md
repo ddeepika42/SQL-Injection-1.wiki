@@ -43,5 +43,35 @@ To solve the lab, retrieve the contents of the /etc/passwd file.
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6532b7e8-c862-4f16-9f35-ad8ca3d927a7)
 
+# Lab: [File path traversal](https://portswigger.net/web-security/file-path-traversal), validation of start of path
+## This lab contains a path traversal vulnerability in the display of product images.
+
+The application transmits the full file path via a request parameter, and validates that the supplied path starts with the expected folder.
+
+To solve the lab, retrieve the contents of the /etc/passwd file
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/abf10bcd-fca9-468e-b35d-7b2720e8bb7b)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/581c5370-1aaa-435c-859e-7bbc89748ff2)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0754d29f-9311-4f11-a1e3-75a55f06fb49)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/05f3d054-0ddb-42ca-98d7-470fe1cf6463)
+
+# Lab: [File path traversal](https://portswigger.net/web-security/file-path-traversal), validation of file extension with null byte bypass
+## This lab contains a path traversal vulnerability in the display of product images.
+
+The application validates that the supplied filename ends with the expected file extension.
+
+To solve the lab, retrieve the contents of the /etc/passwd file.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6cbb585a-8b1e-4012-8e40-d8f5bcd3fa61)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ee980061-760f-4032-b30d-9a3ed3a74f2b)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1d96b96a-6494-423b-9e04-b8ff039adf5c)
+
+
+
 
 

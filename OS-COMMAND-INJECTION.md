@@ -22,3 +22,13 @@ The application serves the images for the product catalog from this location. Yo
 To solve the lab, execute the whoami command and retrieve the output.
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/142dcffb-0b07-41e7-a4a0-6d2177920f48)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/89653d74-f26b-4276-b4cd-f13fc3b28d82)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/47327700-5c0e-4dbc-b248-80520baca0b3)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a11a05f5-9b22-44d7-9394-1d9c67d90636)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/17d56462-7593-428a-a7b0-7001d5c35db5)
+
+

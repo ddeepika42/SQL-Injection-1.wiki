@@ -31,4 +31,6 @@ To solve the lab, execute the whoami command and retrieve the output.
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/17d56462-7593-428a-a7b0-7001d5c35db5)
 
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0c346eb0-676e-4603-9d5b-4f3226153bca)
+
 

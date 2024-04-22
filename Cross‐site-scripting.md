@@ -106,3 +106,37 @@ To solve this lab, create an injection that calls the alert() function.
 
 
 
+``Stored``
+# Lab: [Stored XSS](https://portswigger.net/web-security/cross-site-scripting/stored) into anchor href attribute with double quotes HTML-encoded
+## This lab contains a [stored cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/stored) vulnerability in the comment functionality. To solve this lab, submit a comment that calls the alert function when the comment author name is clicked.
+
+*Post a comment with a random alphanumeric string in the "Website" input, then use Burp Suite to intercept the request and send it to Burp Repeater.*
+- Make a second request in the browser to view the post and use Burp Suite to intercept the request and send it to Burp Repeater.
+- Observe that the random string in the second Repeater tab has been reflected inside an anchor href attribute.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/99d30fe0-f060-4ea3-bf2a-e6d2813e6b52)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a0fc905c-dfc6-4a04-976d-c02f8150d232)
+
+``Go back to the home page and redirect the burp ``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/3daa9413-041d-4851-8a3e-0b7357b09e10)
+
+``Response will get redirected``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ac4ea5d5-504a-4794-bf19-3d5f8e52d203)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/522794a4-9271-4dd0-97fa-48a5838da3ef)
+
+
+
+
+
+
+
+
+
+
+
+
+

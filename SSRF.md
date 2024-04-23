@@ -65,4 +65,34 @@ To solve the lab, use this functionality to cause an HTTP request to the public 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/eb2dd6ad-6740-433a-8796-51705f5942ed)
 
 
+# Lab: [SSRF](https://portswigger.net/web-security/ssrf) with blacklist-based input filter
+## This lab has a stock check feature which fetches data from an internal system.
+
+To solve the lab, change the stock check URL to access the admin interface at http://localhost/admin and delete the user carlos.
+
+The developer has deployed two weak anti-SSRF defenses that you will need to bypass
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1d63fb23-8368-4378-b94d-76b55e1c25e9)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/fd4d0cf1-ce77-4833-aac1-5f3f6d11bfa8)
+
+``Request is blocked``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ff936740-06af-4ab0-a856-7a3ece1cc050)
+
+``Bypass the block by changing the URL to: http://127.1/``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/fbe7690a-e3ae-40df-9c3f-874d5fc5b032)
+
+``Change the URL to http://127.1/admin and observe that the URL is blocked again.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/78debf58-0d40-45d9-82a0-3f9eb72f0812)
+
+``Obfuscate the "a" by double-URL encoding it to %2561 to access the admin interface and delete the target user.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a0e7f91a-0f69-40d5-9904-fedd8f42baf4)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/f3058d74-4afa-457f-bec0-194e9b329dce)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c20ebd01-ae12-4893-9a04-23959c326254)
 

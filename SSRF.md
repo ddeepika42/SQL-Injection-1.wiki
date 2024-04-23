@@ -96,3 +96,24 @@ The developer has deployed two weak anti-SSRF defenses that you will need to byp
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c20ebd01-ae12-4893-9a04-23959c326254)
 
+
+# Lab: [SSRF](https://portswigger.net/web-security/ssrf) with filter bypass via open redirection vulnerability
+## This lab has a stock check feature which fetches data from an internal system.
+
+To solve the lab, change the stock check URL to access the admin interface at http://192.168.0.12:8080/admin and delete the user carlos.
+
+The stock checker has been restricted to only access the local application, so you will need to find an open redirect affecting the application first.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/9c4b4fcc-61cf-4a8d-a21e-1403270accbc)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/70296bca-a22d-4af4-8fb7-43a1b55a0305)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/03199247-7c53-4644-86c5-abc5c0d75481)
+
+``Try tampering with the stockApi parameter and observe that it isn't possible to make the server issue the request directly to a different host.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4a1790c5-1270-4855-a0f6-f8a78a140f78)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/de74ebca-2ed4-4f76-a089-b28ce8464a0e)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/e149f7fb-031e-48aa-911d-283a3d737cfb)

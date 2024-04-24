@@ -31,3 +31,17 @@ You can log in to your own account using the following credentials: wiener:peter
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/085632dc-82a8-4eb4-9b47-43292540d5ba)
 
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/f21e43cf-9ebf-4e91-becc-9b03570857df)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/5fdf6923-eba5-4704-8bdf-492b57e0ebd3)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/d72cd81a-5fe8-47b2-a91b-89e748f7f115)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/566821e7-48e3-419d-a10c-131a4c9c080b)
+
+``Change the email address in your exploit so that it doesn't match your own.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/27a4e29a-e9d7-4655-b17d-6ec5b25845a4)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c6084a8f-75bf-4fc5-a77b-8da6a8233d6c)
+

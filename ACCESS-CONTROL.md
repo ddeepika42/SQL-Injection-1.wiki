@@ -1,0 +1,90 @@
+# Lab: Unprotected admin functionality
+## This lab has an unprotected admin panel.
+
+Solve the lab by deleting the user carlos
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/46f60364-8866-4c96-a9f3-b7a95ba85d62)
+
+``Now we need to bypass this page and directly access the admin page.``
+
+``For that we tried accessing it using /admin but not worked.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/5748c112-e729-4c2e-abec-7e262cf52f93)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1245152a-deed-4a4b-8ad7-9edd9562a5fe)
+
+``In the URL bar, replace /robots.txt with /administrator-panel to load the admin panel.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/87684984-3ce1-415f-a1b6-cc979290e2ae)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/739e34b4-65c7-4048-b2e5-ae2862902edb)
+
+
+# Lab: Unprotected admin functionality with unpredictable URL
+## This lab has an unprotected admin panel. It's located at an unpredictable location, but the location is disclosed somewhere in the application.
+
+Solve the lab by accessing the admin panel, and using it to delete the user carlos.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/655625ba-690b-48a5-9acd-6eee49b9ba35)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/784e3ffd-25b9-4ec2-b805-1a375d2062e5)
+
+``/admin-tz8zuc``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1efbde03-edf7-4aad-98a6-9683c6daaf69)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4866f5ab-dda4-4eb0-a650-a5effc715dce)
+
+
+# Lab: User role controlled by request parameter
+## This lab has an admin panel at /admin, which identifies administrators using a forgeable cookie.
+
+Solve the lab by accessing the admin panel and using it to delete the user carlos.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2bf90d4c-d7c3-4f13-9b75-e2bc750f93ee)
+
+``We need to get admin privilage to delete the user carlos. So first we try /admin and observe that you can't access the admin panel``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/5ab94c77-6933-417c-9225-cf7e01131c37)
+
+``It says we can view only if we are admin. We have a login credential wiener:peter lets try with that.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/3839f706-5f34-4a6e-bf0b-aec1b16285f9)
+
+- Logged in but admin panel is not visible.
+
+- So we need to check the request we made while login.
+
+``In POST request-``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/d4035ac7-26b6-44d4-9542-860ffa385475)
+
+- We will change this to True in GET request and try to get admin panel.
+
+- In GET request-
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c1f8d52b-a24e-4867-8d7b-3dac9a820de9)
+
+``We searched but the admin panel is not given, now we will send the get request to repeter and change the Admin=true.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/e011fd4f-6577-4ab0-bb64-9f1ea0baf0f3)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/9ed2db0e-2ac0-49d8-9cbd-5774f6de3c22)
+
+``Now admin panel is visble now send this request and access the admin privilage.``
+
+``For that select inspect go to application then go to cookie and change from admin= false to admin= true .``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/eb1602a7-784b-4a56-a5cd-df6f66eb9f16)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/29f94fd5-857b-4625-8a03-ca9cea2bc59f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/526f6225-8857-483a-a877-0d92d5e41e0c)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1bb30349-cdd1-4ebf-b55f-ef3f7db37f16)
+
+
+
+

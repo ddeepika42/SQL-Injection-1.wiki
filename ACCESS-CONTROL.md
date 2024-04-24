@@ -110,6 +110,77 @@ You can log in to your own account using the following credentials: wiener:peter
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/3b1ff134-b16a-465e-a925-e51b8a739b0d)
 
 
+# Lab: User ID controlled by request parameter
+## This lab has a horizontal privilege escalation vulnerability on the user account page.
+
+To solve the lab, obtain the API key for the user carlos and submit it as the solution.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/47858c90-6b55-4905-9886-be161023f089)
+
+``We need to get admin privilage to delete the user carlos. So first we try /admin and observe that you can't access the admin panel.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/8e4605aa-57b3-4238-b22a-4bc2b82eff18)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2f961672-2051-4624-b53a-969c194d7905)
+
+``change id carlos``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1f832ddf-4e01-420e-bdfa-3e7616552f41)
+
+``API: a20lKKIrD7x8HJUEFQhoKK1Hc0HriP``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4fe92e0a-c74c-4d07-8d8f-7af784bbed70)
+
+# Lab: User ID controlled by request parameter, with unpredictable user IDs
+## This lab has a horizontal privilege escalation vulnerability on the user account page, but identifies users with GUIDs.
+
+To solve the lab, find the GUID for carlos, then submit his API key as the solution.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4ad944ab-097a-436f-aa6f-523ac904ec1e)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0d413219-a8ba-4332-a3fd-5d524451002a)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/009627e6-6b7e-4693-bf59-18971e735a6e)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1e93403c-d1d1-4be6-b0d0-5033b1c5be8f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/9371ee06-cf9e-4024-b7a5-0daa86c1b1a4)
+
+
+# Lab: User ID controlled by request parameter with data leakage in redirect
+## This lab contains an [access control](https://portswigger.net/web-security/access-control) vulnerability where sensitive information is leaked in the body of a redirect response.
+
+To solve the lab, obtain the API key for the user carlos and submit it as the solution.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/fec74bae-bda7-41fd-ace2-14c2f70fc754)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/2080bbf5-5e5b-4bfa-9265-e6ab304fee9d)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/7c4c2fc7-b4d9-419d-8429-44efdfe06b11)
+
+``API: g9UmqhrKq4Hr3JVCca7GPipJHJZQBrR3``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/fdaddd72-de6c-4172-8682-4d17c2f11db7)
+
+
+# Lab: User ID controlled by request parameter with password disclosure
+## This lab has user account page that contains the current user's existing password, prefilled in a masked input.
+
+To solve the lab, retrieve the administrator's password, then use it to delete the user carlos.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4041725b-edcd-4f91-a5bb-3ca76566f065)
+
+
+
 
 
 

@@ -179,8 +179,24 @@ You can log in to your own account using the following credentials: wiener:peter
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4041725b-edcd-4f91-a5bb-3ca76566f065)
 
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4a5a1ac6-ca71-4ab9-9df6-79cdb5e4c4b1)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/7410b9a9-b39b-4e7c-a55c-66d8fbee9370)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/11ff39ba-f7ce-4ec0-a1ae-2f2d64ad40a7)
 
 
+# Lab: [Insecure direct object references](https://portswigger.net/web-security/access-control/idor)
+## This lab stores user chat logs directly on the server's file system, and retrieves them using static URLs.
 
+Solve the lab by finding the password for the user carlos, and logging into their account.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/b886df90-ff0f-48e3-a4bf-93fafa0c1c18)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1b510153-aa6f-4582-a4b4-e0060a2a653e)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/08711986-7778-4918-9cb1-51f06098a982)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ea176880-78ae-46e2-ba12-6160183bdcab)
 
 

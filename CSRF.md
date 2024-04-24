@@ -73,3 +73,31 @@ You can log in to your own account using the following credentials: wiener:peter
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/fa7e5136-c48d-4a6f-a37d-7438c5026785)
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/91c2cd4c-9144-4a3f-9f31-008ef60dc8cf)
+
+
+# Lab: CSRF where token is not tied to user session
+## This lab's email change functionality is vulnerable to CSRF. It uses tokens to try to prevent CSRF attacks, but they aren't integrated into the site's session handling system.
+
+To solve the lab, use your exploit server to host an HTML page that uses a [CSRF attack](https://portswigger.net/web-security/csrf) to change the viewer's email address.
+
+You have two accounts on the application that you can use to help design your attack. The credentials are as follows:
+
+wiener:peter
+carlos:montoya
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/e05093e1-dbdb-416c-ac27-1701454f6924)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/bcc99750-d88d-4755-86a1-469366728582)
+
+``Note csrf toke:twNTiyY3vJnT9yOzYNsiIbKT1WmH141L``
+``open private browser and open an account``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/14fc6b3e-e298-4b48-81f1-e45daffac336)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/bfbf5236-f8a8-4eac-8c0c-46fa5d56df7e)
+
+orlbdM4plg90bz2EPqefV001tNviHNfl
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4ec124ea-a26c-440f-852d-aa122c0400bb)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/920edcec-4e13-4cae-99b9-b1b47565218f)

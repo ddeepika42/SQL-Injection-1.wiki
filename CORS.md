@@ -6,3 +6,13 @@ To solve the lab, craft some JavaScript that uses CORS to retrieve the administr
 You can log in to your own account using the following credentials: wiener:peter
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/fc3885a1-a078-4666-bb87-05edc8ab8803)
+
+``Review the history and observe that your key is retrieved via an AJAX request to /accountDetails, and the response contains the Access-Control-Allow-Credentials header suggesting that it may support CORS.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/d49da65a-3ba8-4aca-8d38-e12b44833d6f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c798f776-80d8-4879-8034-735643c9b848)
+ 
+``add header``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1661dc73-ddc1-4a35-a99d-e3037c5e2eef)

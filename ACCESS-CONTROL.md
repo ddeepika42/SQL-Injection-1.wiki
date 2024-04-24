@@ -86,5 +86,30 @@ You can log in to your own account using the following credentials: wiener:peter
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1bb30349-cdd1-4ebf-b55f-ef3f7db37f16)
 
 
+# Lab: User role can be modified in user profile
+## This lab has an admin panel at /admin. It's only accessible to logged-in users with a roleid of 2.
+
+Solve the lab by accessing the admin panel and using it to delete the user carlos.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0b1edb33-a6a1-4565-8fe1-c514f1439d96)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6459a3dd-5e7e-4afa-8436-de06b56662d8)
+
+``The response contains your role ID.``
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/d351f12c-17c4-45ae-9cb5-98c70cf3c7b9)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/50859e45-9d30-4b20-a7c4-99057ca1490d)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/46428dd3-70a3-491b-8a74-a0ade87dd7ed)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/f5af06ca-d99f-4878-8102-880f664f6d37)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/3b1ff134-b16a-465e-a925-e51b8a739b0d)
+
+
+
 
 

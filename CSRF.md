@@ -45,3 +45,31 @@ You can log in to your own account using the following credentials: wiener:peter
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c6084a8f-75bf-4fc5-a77b-8da6a8233d6c)
 
+
+# Lab: CSRF where token validation depends on token being present
+## This lab's email change functionality is vulnerable to CSRF.
+
+To solve the lab, use your exploit server to host an HTML page that uses a [CSRF attack](https://portswigger.net/web-security/csrf) to change the viewer's email address.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/3da3f079-c973-4f57-bdce-02d064d90ce5)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/13a4aa09-55fd-4400-be87-df6fad884e18)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ed21d787-fdde-4324-a03f-968472f8d682)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/5cc77d42-d1fd-4117-831b-bcdce7827c28)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/614c054f-ee70-4a5d-b358-bb9d3ffce39c)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/9a18c7a4-c35d-44b1-9d45-13c26dacc4f7)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/beaaffd6-b3e1-4b9a-90eb-55b1f60f4805)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/e8e6c269-0a84-4fef-b1ec-41f349ca6ea8)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/fa7e5136-c48d-4a6f-a37d-7438c5026785)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/91c2cd4c-9144-4a3f-9f31-008ef60dc8cf)

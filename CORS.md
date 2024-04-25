@@ -16,3 +16,12 @@ You can log in to your own account using the following credentials: wiener:peter
 ``add header``
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1661dc73-ddc1-4a35-a99d-e3037c5e2eef)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/f8dc14e4-1782-48d0-a9df-597f0f0b6072)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/8c817c1e-807a-4356-9cb8-d14e953e5946)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0456b1eb-609b-415d-8f8e-55f842b4f06d)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ab08381b-1db7-43e8-8672-7bc50ead3bb4)
+

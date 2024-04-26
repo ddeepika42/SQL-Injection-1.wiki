@@ -183,8 +183,36 @@ To solve this lab, create an injection that calls the alert() function.
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/9cfbde51-fef5-4743-bb84-4844c7bc4d75)
 
 
+# Lab: Stored DOM XSS
+## This lab demonstrates a stored DOM vulnerability in the blog comment functionality. To solve this lab, exploit this vulnerability to call the alert() function
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/d3879566-c59b-4402-ad00-a3108f2c8dbb)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/56772d4c-2537-4958-89be-abb13391dcd1)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/84c5d19c-38bd-4fc7-9001-3315f989ab25)
 
 
+# Lab: Reflected XSS into HTML context with most tags and attributes blocked
+## This lab contains a reflected XSS vulnerability in the search functionality but uses a web application firewall (WAF) to protect against common XSS vectors.
+
+To solve the lab, perform a cross-site scripting attack that bypasses the WAF and calls the print() function.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ff65ce36-8a02-47b6-bcbf-7827e0de8f0b)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0e2c20ff-e6a2-4eb3-a384-f2a6cba7c60f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/5f78b47a-e1a4-47d3-bad5-cbfdf270898c)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ee08a742-0e19-46cb-9885-946e9fb5f5f6)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/266f866e-b2ce-4951-8e99-5a0630d5da9c)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/26a9ace7-bb0b-4b15-b52f-6cced15ac4af)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a6f0dfe7-0fea-444a-99b6-7721c4b536c9)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0ae3ede3-73cf-4ad9-a79b-0096edbab857)
 
 
 

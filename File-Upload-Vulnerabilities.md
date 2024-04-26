@@ -21,3 +21,17 @@ You can log in to your own account using the following credentials: wiener:peter
 
 
 
+# Lab: Web shell upload via Content-Type restriction bypass
+## This lab contains a vulnerable image upload function. It attempts to prevent users from uploading unexpected file types, but relies on checking user-controllable input to verify this.
+
+To solve the lab, upload a basic PHP web shell and use it to exfiltrate the contents of the file /home/carlos/secret. Submit this secret using the button provided in the lab banner.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c2e52814-5e08-4073-a2e2-32a27f896144)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/9e71c15f-cda6-4ff6-88cd-d9b351939b0f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/a4025368-70cb-4dd0-8c8b-e42b595743a0)
+
+

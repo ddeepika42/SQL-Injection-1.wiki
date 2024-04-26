@@ -136,6 +136,51 @@ To solve this lab, create an injection that calls the alert() function.
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/522794a4-9271-4dd0-97fa-48a5838da3ef)
 
 
+# Lab: DOM XSS in document.write sink using source location.search inside a select element
+## This lab contains a DOM-based cross-site scripting vulnerability in the stock checker functionality. It uses the JavaScript document.write function, which writes data out to the page. The document.write function is called with data from location.search which you can control using the website URL. The data is enclosed within a select element.
+
+To solve this lab, perform a cross-site scripting attack that breaks out of the select element and calls the alert function.
+
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ccb95150-1473-472b-98bf-cec3cd3a7ccf)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/573cd43f-f1e9-483b-a525-03a3c646b63a)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/15f614d3-f698-4a5c-8bc6-ed2b578d17ca)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/b766db05-4446-4976-87bd-10fc3f0ead4e)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/611c9494-8f54-4547-b3e1-e353fb7d0ff9)
+
+
+# Lab: DOM XSS in AngularJS expression with angle brackets and double quotes HTML-encoded
+## This lab contains a DOM-based cross-site scripting vulnerability in a AngularJS expression within the search functionality.
+
+AngularJS is a popular JavaScript library, which scans the contents of HTML nodes containing the ng-app attribute (also known as an AngularJS directive). When a directive is added to the HTML code, you can execute JavaScript expressions within double curly braces. This technique is useful when angle brackets are being encoded.
+
+To solve this lab, perform a cross-site scripting attack that executes an AngularJS expression and calls the alert function
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6851d4ef-c52b-4b8e-a87f-79373ac192af)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/684557bd-a11c-4466-92b8-274f83b78863)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/8336a63c-4763-4ca9-a4de-4d0b9efee6f5)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/697a48a9-6bd1-4c8d-b094-12e6e34343db)
+
+
+# Lab: Reflected DOM XSS
+## This lab demonstrates a reflected DOM vulnerability. Reflected DOM vulnerabilities occur when the server-side application processes data from a request and echoes the data in the response. A script on the page then processes the reflected data in an unsafe way, ultimately writing it to a dangerous sink.
+
+To solve this lab, create an injection that calls the alert() function.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/52ed7820-afe3-40a7-9768-60d6833de329)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/3554f438-4fb1-4f88-b83d-60f0b86bfb5d)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/6d11fbdc-50f7-4a63-8871-24aaf2a68271)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/9cfbde51-fef5-4743-bb84-4844c7bc4d75)
 
 
 

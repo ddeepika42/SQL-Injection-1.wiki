@@ -215,6 +215,76 @@ To solve the lab, perform a cross-site scripting attack that bypasses the WAF an
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0ae3ede3-73cf-4ad9-a79b-0096edbab857)
 
 
+# Lab: Reflected XSS into HTML context with all tags blocked except custom ones
+## This lab blocks all HTML tags except custom ones.
+
+To solve the lab, perform a cross-site scripting attack that injects a custom tag and automatically alerts document.cookie.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ab918b36-d599-4c50-9d6d-9ffe684cc79f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/cf030121-c276-4dff-ac6d-91ee940015bc)
+
+
+# Lab: Reflected XSS with some SVG markup allowed
+## This lab has a simple reflected XSS vulnerability. The site is blocking common tags but misses some SVG tags and events.
+
+To solve the lab, perform a cross-site scripting attack that calls the alert() function.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/894c6b4c-1e27-48e7-9f6c-25c37b99063c)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/3160dca2-773a-4a72-b75b-e31df39e69ba)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1693b619-228b-4ddc-aab9-b0f7be9ec7e8)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/f03d66ef-da7b-4f8a-9ddb-a750e2dc28fb)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/118bdeb3-9ef5-44d5-ae00-2e2f044ca0ac)
+
+
+# Lab: Reflected XSS in canonical link tag
+## This lab reflects user input in a canonical link tag and escapes angle brackets.
+
+To solve the lab, perform a cross-site scripting attack on the home page that injects an attribute that calls the alert function.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/1ff0123f-a866-4fc9-b76a-b730b80c1413)
+
+
+# Lab: Reflected XSS into a JavaScript string with single quote and backslash escaped
+## This lab contains a reflected cross-site scripting vulnerability in the search query tracking functionality. The reflection occurs inside a JavaScript string with single quotes and backslashes escaped.
+
+To solve this lab, perform a cross-site scripting attack that breaks out of the JavaScript string and calls the alert function.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/863d5972-f320-4fda-b206-571291fecdfd)
+
+# Lab: Reflected XSS into a JavaScript string with angle brackets and double quotes HTML-encoded and single quotes escaped
+## This lab contains a reflected cross-site scripting vulnerability in the search query tracking functionality where angle brackets and double are HTML encoded and single quotes are escaped.
+
+To solve this lab, perform a cross-site scripting attack that breaks out of the JavaScript string and calls the alert function.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/c635e384-3b7d-4716-b224-eb82a0623036)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/b068c5c4-cd4b-4ef2-9cc7-a03736cbb22b)
+
+
+# Lab: Stored XSS into onclick event with angle brackets and double quotes HTML-encoded and single quotes and backslash escaped
+## This lab contains a stored cross-site scripting vulnerability in the comment functionality.
+
+To solve this lab, submit a comment that calls the alert function when the comment author name is clicked
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0c298387-738b-4405-a3ec-7a5ac2787445)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/93a296e2-a232-408d-b241-a2441efb3a8e)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/d0819cb9-b685-4987-a7f5-f59dc1d2330f)
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/0dae03bc-076b-4174-9dc9-a6b37a21314e)
+
+
+# Lab: Reflected XSS into a template literal with angle brackets, single, double quotes, backslash and backticks Unicode-escaped
+## This lab contains a reflected cross-site scripting vulnerability in the search blog functionality. The reflection occurs inside a template string with angle brackets, single, and double quotes HTML encoded, and backticks escaped. To solve this lab, perform a cross-site scripting attack that calls the alert function inside the template string.
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/fb3e7d1b-5cb5-4939-87a2-3095e78865e3)
+
 
 
 

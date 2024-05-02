@@ -25,3 +25,23 @@ You can log in to your own account using the following credentials: wiener:peter
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/ab08381b-1db7-43e8-8672-7bc50ead3bb4)
 
+
+# Lab: [CORS](https://portswigger.net/web-security/cors) vulnerability with trusted null origin
+## This website has an insecure CORS configuration in that it trusts the "null" origin.
+
+To solve the lab, craft some JavaScript that uses CORS to retrieve the administrator's API key and upload the code to your exploit server. The lab is solved when you successfully submit the administrator's API key.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/42ce5840-e8d0-4768-ae5e-1a18b72795b2)
+
+
+# Lab: [CORS](https://portswigger.net/web-security/cors) vulnerability with trusted insecure protocols
+## This website has an insecure CORS configuration in that it trusts all subdomains regardless of the protocol.
+
+To solve the lab, craft some JavaScript that uses CORS to retrieve the administrator's API key and upload the code to your exploit server. The lab is solved when you successfully submit the administrator's API key.
+
+You can log in to your own account using the following credentials: wiener:peter
+
+
+

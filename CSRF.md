@@ -101,3 +101,7 @@ orlbdM4plg90bz2EPqefV001tNviHNfl
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/4ec124ea-a26c-440f-852d-aa122c0400bb)
 
 ![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/920edcec-4e13-4cae-99b9-b1b47565218f)
+
+## CSRF completed labs:
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/78508e59-b794-410e-82f7-e31013cd51dd)
+

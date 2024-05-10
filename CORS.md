@@ -1,3 +1,4 @@
+
 # Lab: [CORS](https://portswigger.net/web-security/cors) vulnerability with basic origin reflection
 ## This website has an insecure CORS configuration in that it trusts all origins.
 
@@ -42,6 +43,9 @@ You can log in to your own account using the following credentials: wiener:peter
 To solve the lab, craft some JavaScript that uses CORS to retrieve the administrator's API key and upload the code to your exploit server. The lab is solved when you successfully submit the administrator's API key.
 
 You can log in to your own account using the following credentials: wiener:peter
+
+## Total completed labs in CORS:
+![image](https://github.com/ddeepika42/SQL-Injection-1/assets/59677495/22f9e54d-4fdd-4974-ba9e-180fa08ca472)
 
 
 
